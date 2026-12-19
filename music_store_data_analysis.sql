@@ -1,3 +1,4 @@
+--Set A
 --Q1: Who is the senior most employee based on job title?
 
 select * from employee
@@ -31,7 +32,7 @@ order by invoice_total desc;
 --Q5: Who is the best customer? The customer who has spent the most money will be declared the best customer. Write a query that
 --returns the person who has spent the most money.
 
-select customer.customer_id,customer.first_name,customer.last_name sum(invoice.total) as total
+select customer.customer_id,customer.first_name,customer.last_name,sum(invoice.total) as total
 from customer
 join invoice on customer.customer_id=invoice.customer_id
 group by customer.customer_id
@@ -39,7 +40,7 @@ order by total desc
 limit 1;
 
 
-
+--Set B
 --Q1: Write query to return the email, first name, last name, & Genre of all Rock Music listeners. Return your list ordered 
 --alphabetically by email starting with A
 select distinct email,first_name,last_name
@@ -75,7 +76,7 @@ where milliseconds> (
 	 from track)
 order by milliseconds desc;
 
-
+--Set C
 --Q1: Find how much amount spent by each customer on artists? Write a query to return customer name, artist name and total spent
 
 
