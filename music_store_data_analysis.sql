@@ -117,7 +117,7 @@ with popular_genre as
    group by 2,3,4
    order by 2 asc, 1 desc
 )
-select * from popular_genre where RowNo<=1
+select * from popular_genre where RowNo<=1;
 
 --Q3: Write a query that determines the customer that has spent the most on music for each country. Write a query that
 --returns the country along with the top customer and how much they spent.
